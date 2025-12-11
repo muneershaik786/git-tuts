@@ -1,0 +1,1 @@
+print("muneer entry course")
